@@ -55,7 +55,7 @@ Ideal for controlled disruption and security testing. Based on 2.4GHz communicat
 It has a big range (over 30Meters+ - may vary on your antenna and hardware setup!) on newest Bluetooth versions with casual 2.4GHz antennas, you can easily increase this as well by taking some simple "bigger" router antennas.
 An amplifier (2.4GHz) may be a good option too!
 
-Remember that jamming is illegal and should not be used with malicious intent!
+Do not use this device to interfere with wireless communications. If you suspect that it is causing interference, switch it off immediately.
 
 
 
